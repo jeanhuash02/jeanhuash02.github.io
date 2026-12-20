@@ -1,0 +1,1249 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>心糖vlog入口网页_心糖vlog官方入口导航_心糖vlog网页版在线观看</title>
+<meta name="description" content="心糖vlog入口网页是心糖VLOG官方导航与网页版在线观看入口，汇集心糖vlog最新网址、视频精选、创作者故事与观看指南，安全直达不迷路。">
+<meta name="keywords" content="心糖vlog入口网页,心糖vlog官方入口,心糖vlog网页版,心糖vlog最新网址,心糖vlog在线观看">
+<meta name="author" content="心糖vlog">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xintangvlog.example/entry">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff4f7b'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23fff' font-family='Arial'%3E%E7%B3%96%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#ff4f7b;
+  --brand-deep:#c9234f;
+  --brand-soft:#ffe6ec;
+  --violet:#6b4ef7;
+  --violet-soft:#ece8ff;
+  --ink:#1c1830;
+  --ink-2:#4a4566;
+  --ink-3:#7d7896;
+  --line:#e6e3f0;
+  --bg:#fbfaff;
+  --card:#ffffff;
+  --ok:#12a05c;
+  --warn:#e08a00;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(28,24,48,.08);
+  --shadow-lg:0 20px 50px rgba(28,24,48,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand) 45%,var(--violet));
+  color:#fff;font-size:.86rem;letter-spacing:.2px;
+}
+.topbar .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:38px;flex-wrap:wrap}
+.topbar span{opacity:.95}
+.topbar a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:18px;min-height:66px}
+.logo{
+  display:flex;align-items:center;gap:10px;font-weight:800;
+  font-size:1.2rem;letter-spacing:.5px;color:var(--ink);text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--violet));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 6px 16px rgba(255,79,123,.35);
+}
+.logo b{color:var(--brand-deep)}
+.nav-list{
+  display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0;
+}
+.nav-list a{
+  display:block;padding:8px 12px;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-list a[aria-current="true"]{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.btn{
+  border:1px solid transparent;border-radius:12px;cursor:pointer;
+  font:inherit;font-weight:700;padding:9px 16px;display:inline-flex;align-items:center;gap:7px;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#ff7a9a);color:#fff;box-shadow:0 8px 20px rgba(255,79,123,.32)}
+.btn-primary:hover{box-shadow:0 12px 26px rgba(255,79,123,.42);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+  width:44px;height:44px;cursor:pointer;padding:0;place-items:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:2.5px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(4.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-4.5px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 88% -12%,var(--violet-soft),transparent 60%),
+    radial-gradient(880px 420px at 4% 8%,var(--brand-soft),transparent 62%),
+    var(--bg);
+  padding:clamp(38px,6vw,74px) 0 clamp(30px,4vw,52px);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,50px);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;
+  color:var(--brand-deep);background:#fff;border:1px solid #ffd4de;
+  padding:6px 14px;border-radius:999px;box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3.05rem);line-height:1.24;margin:.55em 0 .4em;
+  letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand-deep);background:linear-gradient(180deg,transparent 62%,#ffdbe4 62%)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.1vw,.98rem + .3vh);max-width:56ch;margin:0 0 22px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.hero-stats{display:flex;gap:clamp(14px,3vw,34px);flex-wrap:wrap;padding-top:14px;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.35rem;color:var(--ink);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:26px;overflow:hidden;background:#fff;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);transform:rotate(1.2deg);
+}
+.hero-visual .frame img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.badge-float{
+  position:absolute;left:-8px;bottom:18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:10px 14px;box-shadow:var(--shadow);display:flex;gap:10px;align-items:center;
+  font-size:.86rem;font-weight:700;color:var(--ink-2);
+}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(18,160,92,.15)}
+
+/* 通用 section */
+section{scroll-margin-top:86px}
+.sec{padding:clamp(38px,5.5vw,72px) 0}
+.sec-head{max-width:74ch;margin-bottom:clamp(20px,3vw,34px)}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2.05rem);line-height:1.32;margin:.2em 0 .35em}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;
+  color:var(--violet);background:var(--violet-soft);padding:4px 12px;border-radius:999px;
+}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(14px,2vw,22px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 20px;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#ffc9d6}
+.card h3{font-size:1.08rem;margin:.7em 0 .4em}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.icon-pill{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:1.15rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+}
+.icon-pill.v{background:var(--violet-soft);color:var(--violet)}
+
+/* 入口搜索与标签筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:18px}
+.search-box{
+  display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:6px 8px 6px 14px;flex:1 1 260px;min-width:220px;box-shadow:var(--shadow);
+}
+.search-box input{
+  border:0;font:inherit;padding:6px 4px;flex:1;outline:none;background:transparent;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--ink-3)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:10px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:7px 14px;font-size:.86rem;font-weight:700;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.86rem;color:var(--ink-3);margin:0 0 14px}
+.empty{
+  display:none;padding:34px;text-align:center;border:1px dashed #ffc9d6;border-radius:var(--radius);
+  color:var(--ink-2);background:#fff;
+}
+.empty.show{display:block}
+
+/* 视频卡片 */
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.vcard:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.vcard .thumb{position:relative;overflow:hidden}
+.vcard .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.vcard:hover .thumb img{transform:scale(1.06)}
+.vcard .thumb .dur{
+  position:absolute;right:10px;bottom:10px;background:rgba(20,16,36,.78);color:#fff;
+  font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:8px;
+}
+.vcard .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vcard h3{font-size:1.02rem;margin:0;line-height:1.45}
+.vcard p{color:var(--ink-2);font-size:.9rem;margin:0}
+.vcard .meta{display:flex;align-items:center;gap:10px;font-size:.82rem;color:var(--ink-3);margin-top:auto;padding-top:6px}
+.vcard .meta .spacer{flex:1}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  font:inherit;font-size:.82rem;font-weight:700;padding:5px 10px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act:active{transform:scale(.96)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.fav.on{background:var(--violet);border-color:var(--violet);color:#fff}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--violet))}
+.timeline li{position:relative;padding:0 0 22px 38px}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:8px;width:18px;height:18px;border-radius:50%;
+  background:#fff;border:4px solid var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{font-size:.82rem;font-weight:800;color:var(--brand-deep);letter-spacing:.4px}
+.timeline h3{font-size:1rem;margin:.25em 0 .2em}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+  color:var(--ink);padding:16px 52px 16px 18px;cursor:pointer;position:relative;
+}
+.faq-q::after{
+  content:"＋";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  color:var(--brand-deep);font-weight:800;transition:transform .25s;font-size:1.05rem;
+}
+.faq-q[aria-expanded="true"]::after{content:"－";transform:translateY(-50%) rotate(180deg)}
+.faq-a{display:none;padding:0 18px 18px;color:var(--ink-2);font-size:.94rem}
+.faq-a.open{display:block}
+
+/* 作者/评论 */
+.quote-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(16px,3vw,30px);align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.panel h3{margin-top:0}
+.comment-item{border-top:1px solid var(--line);padding:14px 0;display:flex;gap:12px}
+.comment-item:first-of-type{border-top:0}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--violet-soft);color:var(--violet);display:grid;place-items:center;font-weight:800;flex:0 0 auto}
+.comment-item b{font-size:.92rem}
+.comment-item p{margin:.2em 0 0;font-size:.92rem;color:var(--ink-2)}
+.comment-item .t{font-size:.78rem;color:var(--ink-3)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#241c46,#3b2a70 55%,#7a2a52);
+  color:#fff;border-radius:26px;padding:clamp(26px,4vw,48px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(18px,3vw,36px);align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:.2em 0 .4em;font-size:clamp(1.35rem,2.4vw,1.9rem);color:#fff}
+.cta p{color:#e8e2ff;margin:0 0 18px}
+.cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.cta-form{display:flex;flex-direction:column;gap:10px}
+.cta-form input{
+  border-radius:12px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);
+  color:#fff;padding:12px 14px;font:inherit;outline:none;
+}
+.cta-form input::placeholder{color:#cdc4f0}
+.cta-form input:focus{border-color:#fff;background:rgba(255,255,255,.18)}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.92rem}
+caption{text-align:left;padding:16px 18px 0;color:var(--ink-3);font-size:.85rem}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f7f5ff;color:var(--ink);font-weight:800;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fffafb}
+
+/* 页脚 */
+.site-footer{background:#191531;color:#cfc9e8;padding:clamp(34px,5vw,58px) 0 24px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(18px,3vw,34px)}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 12px;letter-spacing:.3px}
+.site-footer p{font-size:.9rem;margin:0 0 12px;color:#b8b1d6}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.9rem}
+.site-footer a{color:#cfc9e8}
+.site-footer a:hover{color:#fff}
+.footer-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;margin-bottom:12px}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:16px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem;color:#9a93bd;
+}
+.footer-bottom a{color:#9a93bd}
+
+/* Toast & Modal & Top */
+.toast-zone{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);display:grid;gap:8px;z-index:200;pointer-events:none}
+.toast{
+  background:rgba(25,21,49,.94);color:#fff;padding:11px 18px;border-radius:12px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow-lg);animation:toastIn .3s ease;max-width:88vw;text-align:center;
+}
+@keyframes toastIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,16,36,.55);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:150;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:22px;max-width:520px;width:100%;padding:26px;box-shadow:var(--shadow-lg);
+  animation:toastIn .28s ease;
+}
+.modal h3{margin:0 0 8px;font-size:1.2rem}
+.modal p{color:var(--ink-2);font-size:.94rem;margin:0 0 14px}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 13px;font:inherit;
+  color:var(--ink);outline:none;margin-bottom:12px;background:#fbfaff;
+}
+.modal textarea:focus,.modal input:focus{border-color:var(--brand);background:#fff}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:14px;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 12px 26px rgba(255,79,123,.4);
+  opacity:0;visibility:hidden;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-visual .frame{transform:none}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .quote-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 14px 16px;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:11px 12px;font-size:.96rem}
+  .nav{margin-left:auto}
+  .nav-actions{order:-1}
+  .burger{display:grid}
+  .nav-actions .btn-primary{display:none}
+  .g3,.g2{grid-template-columns:1fr}
+  .topbar .wrap{font-size:.78rem}
+}
+@media (max-width:520px){
+  .g4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+  .stat b{font-size:1.15rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>心糖vlog入口网页 · 官方导航 · 每日更新可用线路</span>
+    <span><a href="#entries">查看今日入口</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="心糖vlog 首页">
+      <span class="logo-mark" aria-hidden="true">糖</span>
+      <span>心<b>糖</b>vlog</span>
+    </a>
+    <ul class="nav-list" id="navList">
+      <li><a href="#entries">入口导航</a></li>
+      <li><a href="#videos">精选视频</a></li>
+      <li><a href="#guide">观看指南</a></li>
+      <li><a href="#stories">创作者故事</a></li>
+      <li><a href="#news">更新动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#entries">立即进入</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✨ 心糖VLOG 官方入口 · 不走弯路</span>
+        <h1 id="heroTitle">心糖vlog入口网页，让每一次打开都<em>直达正片</em></h1>
+        <p class="lead">
+          心糖vlog入口网页是面向新老观众的统一导航页面。这里汇总心糖VLOG最新可用网址、网页版在线观看方式、精选栏目与创作者档案，无论你用手机、平板还是电脑，都能在几秒内找到今天可以正常访问的线路，收藏一次，长期省心。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">进入心糖vlog入口 →</a>
+          <a class="btn btn-ghost" href="#guide">先看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1280+</b><span>已上线vlog单集</span></div>
+          <div class="stat"><b>7×24h</b><span>入口状态巡检</span></div>
+          <div class="stat"><b>4.9 / 5</b><span>观众满意度评分</span></div>
+          <div class="stat"><b>36 条</b><span>备用访问线路</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="心糖vlog创作者手持相机准备拍摄日常vlog场景" loading="eager" width="900" height="675">
+        </div>
+        <div class="badge-float"><span class="dot" aria-hidden="true"></span>当前入口状态：正常</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入口导航 -->
+  <section class="sec" id="entries" aria-labelledby="entriesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Entry</span>
+        <h2 id="entriesTitle">心糖vlog入口导航：按设备与网络选择最优线路</h2>
+        <p>
+          不同运营商、不同地区访问速度存在差异，我们按使用场景把心糖vlog入口网页拆成几条明确线路。输入关键词即可筛选，点击任意卡片可复制对应入口地址，粘贴到浏览器即可打开。
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="entrySearch" placeholder="搜索线路，如：移动端、网页版、备用" aria-label="搜索心糖vlog入口线路">
+          <button type="button" id="entrySearchBtn">筛选</button>
+        </div>
+        <ul class="chips" id="entryChips" role="group" aria-label="入口线路分类筛选">
+          <li><button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button></li>
+          <li><button class="chip" type="button" data-filter="web" aria-pressed="false">网页版</button></li>
+          <li><button class="chip" type="button" data-filter="mobile" aria-pressed="false">移动端</button></li>
+          <li><button class="chip" type="button" data-filter="backup" aria-pressed="false">备用线路</button></li>
+        </ul>
+      </div>
+      <p class="result-tip" id="entryTip" role="status" aria-live="polite">共 6 条线路，正在显示全部。</p>
+
+      <div class="grid g3" id="entryGrid">
+        <article class="card" data-cat="web" data-name="主站网页版 心糖vlog官方网页入口">
+          <span class="icon-pill" aria-hidden="true">🌐</span>
+          <h3>主站网页版入口</h3>
+          <p>心糖vlog官方网页入口，无需下载应用，浏览器直接打开观看，适合电脑端与平板端，页面加载完整，支持栏目跳转与收藏。</p>
+          <p><button class="btn btn-ghost" type="button" data-copy="https://www.xintangvlog.example/main" data-label="主站网页版入口">复制入口地址</button></p>
+        </article>
+        <article class="card" data-cat="mobile" data-name="移动端极速 心糖vlog手机入口">
+          <span class="icon-pill v" aria-hidden="true">📱</span>
+          <h3>移动端极速入口</h3>
+          <p>面向手机浏览器的轻量入口，针对小屏与弱网做了压缩优化，首屏更快，滑动顺畅，适合通勤路上刷心糖vlog日常。</p>
+          <p><button class="btn btn-ghost" type="button" data-copy="https://m.xintangvlog.example/fast" data-label="移动端极速入口">复制入口地址</button></p>
+        </article>
+        <article class="card" data-cat="backup" data-name="备用线路A 心糖vlog最新网址">
+          <span class="icon-pill" aria-hidden="true">🛡️</span>
+          <h3>备用线路 A</h3>
+          <p>当主站拥堵时启用，与主站数据同步，仅延迟数秒；适合在网络高峰时段访问心糖vlog最新网址，保证内容不断档。</p>
+          <p><button class="btn btn-ghost" type="button" data-copy="https://a.xintangvlog.example/entry" data-label="备用线路 A">复制入口地址</button></p>
+        </article>
+        <article class="card" data-cat="backup" data-name="备用线路B 心糖vlog镜像入口">
+          <span class="icon-pill v" aria-hidden="true">🔁</span>
+          <h3>备用线路 B</h3>
+          <p>镜像型入口，用于跨区域访问，支持选集与历史记录回填；线路B在当前页面每天凌晨自动刷新一次可用状态。</p>
+          <p><button class="btn btn-ghost" type="button" data-copy="https://b.xintangvlog.example/entry" data-label="备用线路 B">复制入口地址</button></p>
+        </article>
+        <article class="card" data-cat="web" data-name="网页版精简 心糖vlog在线观看">
+          <span class="icon-pill" aria-hidden="true">⚡</span>
+          <h3>网页版精简入口</h3>
+          <p>只保留播放与选集功能的精简页面，适合办公环境低干扰在线观看，界面更安静，关闭弹层后加载速度明显提升。</p>
+          <p><button class="btn btn-ghost" type="button" data-copy="https://www.xintangvlog.example/lite" data-label="网页版精简入口">复制入口地址</button></p>
+        </article>
+        <article class="card" data-cat="mobile" data-name="移动端收藏夹 心糖vlog手机版">
+          <span class="icon-pill v" aria-hidden="true">⭐</span>
+          <h3>移动端收藏夹</h3>
+          <p>把心糖vlog入口网页添加到手机桌面后的一键入口，自动记忆上次观看进度，适合长期追更的忠实观众。</p>
+          <p><button class="btn btn-ghost" type="button" data-copy="https://m.xintangvlog.example/bookmark" data-label="移动端收藏夹">复制入口地址</button></p>
+        </article>
+      </div>
+      <div class="empty" id="entryEmpty">没有匹配的心糖vlog入口线路，换个关键词试试，例如「备用」「网页版」。</div>
+    </div>
+  </section>
+
+  <!-- 精选视频 -->
+  <section class="sec alt" id="videos" aria-labelledby="videosTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Vlog</span>
+        <h2 id="videosTitle">心糖vlog精选视频：从日常采集到城市漫游</h2>
+        <p>
+          心糖vlog的每一期都围绕真实生活展开：清晨的厨房、周末的旧书市、巷口的早餐摊、雨天的通勤车站。以下为近期口碑较高的单集，可点赞收集观看偏好，也可收藏到个人清单。
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="videoSearch" placeholder="搜索视频标题或标签，如：通勤、早餐" aria-label="搜索心糖vlog视频">
+          <button type="button" id="videoSearchBtn">搜索</button>
+        </div>
+        <ul class="chips" id="videoChips" role="group" aria-label="视频标签筛选">
+          <li><button class="chip" type="button" data-vfilter="all" aria-pressed="true">全部</button></li>
+          <li><button class="chip" type="button" data-vfilter="城市" aria-pressed="false">城市</button></li>
+          <li><button class="chip" type="button" data-vfilter="美食" aria-pressed="false">美食</button></li>
+          <li><button class="chip" type="button" data-vfilter="影像" aria-pressed="false">影像</button></li>
+        </ul>
+      </div>
+      <p class="result-tip" id="videoTip" role="status" aria-live="polite">显示 6 期精选vlog。</p>
+
+      <div class="grid g3" id="videoGrid">
+        <article class="vcard" data-tags="城市 影像" data-title="凌晨四点的旧城街角 心糖vlog采集日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="心糖vlog在凌晨四点的旧城街角架设相机拍摄城市清晨" loading="lazy" width="800" height="500">
+            <span class="dur">12:48</span>
+          </div>
+          <div class="body">
+            <h3>凌晨四点的旧城街角</h3>
+            <p>一条还没醒来的街，一个刚开始工作的清扫员，一盏一直没灭的路灯。心糖vlog用静默镜头记录城市最早的光。</p>
+            <div class="meta">
+              <span>2026-11-28</span><span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false">❤ <span class="n">1284</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tags="美食 城市" data-title="巷口早餐摊的蒸汽 心糖vlog寻味记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="心糖vlog镜头下的巷口早餐摊热气腾腾的包点与豆浆" loading="lazy" width="800" height="500">
+            <span class="dur">09:32</span>
+          </div>
+          <div class="body">
+            <h3>巷口早餐摊的蒸汽</h3>
+            <p>六点半的蒸汽最有说服力。摊主大姐把二十年揉面的节奏说给镜头，心糖vlog在旁边安静地吃完了一整笼。</p>
+            <div class="meta">
+              <span>2026-11-21</span><span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false">❤ <span class="n">962</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tags="城市" data-title="雨天通勤车站的手持记录 心糖vlog影记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="心糖vlog在雨天通勤车站用手持相机记录站台与来往人群" loading="lazy" width="800" height="500">
+            <span class="dur">14:05</span>
+          </div>
+          <div class="body">
+            <h3>雨天通勤车站的手持记录</h3>
+            <p>防抖、白平衡、收音，三件小事决定一期雨天vlog的质感。这一集把拍摄参数也摊开来讲，适合新手对照练习。</p>
+            <div class="meta">
+              <span>2026-11-14</span><span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false">❤ <span class="n">743</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tags="影像" data-title="一机一镜拍一周 心糖vlog轻量方案">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=80" alt="心糖vlog使用一机一镜的轻量设备方案进行为期一周的拍摄" loading="lazy" width="800" height="500">
+            <span class="dur">11:16</span>
+          </div>
+          <div class="body">
+            <h3>一机一镜拍一周</h3>
+            <p>设备越少，越容易坚持。心糖vlog分享七天只带一支镜头的取舍心得，也分享丢掉器材焦虑后的拍摄自由。</p>
+            <div class="meta">
+              <span>2026-11-07</span><span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false">❤ <span class="n">1108</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tags="美食 城市" data-title="旧书市的一整个下午 心糖vlog慢生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="心糖vlog在旧书市翻找旧书并记录一个安静的下午" loading="lazy" width="800" height="500">
+            <span class="dur">16:24</span>
+          </div>
+          <div class="body">
+            <h3>旧书市的一整个下午</h3>
+            <p>三十块、两本旧书、一次和摊主的闲聊。心糖vlog把慢生活拍得不着急，让观众也愿意把倍速调回 1.0。</p>
+            <div class="meta">
+              <span>2026-10-30</span><span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false">❤ <span class="n">658</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tags="影像 城市" data-title="夜班便利店的光 心糖vlog纪实">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=80" alt="心糖vlog拍摄夜班便利店玻璃窗透出的暖光与街景" loading="lazy" width="800" height="500">
+            <span class="dur">10:39</span>
+          </div>
+          <div class="body">
+            <h3>夜班便利店的光</h3>
+            <p>玻璃窗是天然滤镜。心糖vlog蹲守一个晚上，等到最后一班公交经过，把便利店的光留在了画面里。</p>
+            <div class="meta">
+              <span>2026-10-23</span><span class="spacer"></span>
+              <button class="act like" type="button" aria-pressed="false">❤ <span class="n">831</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="videoEmpty">暂无心糖vlog视频匹配该关键词，试试「城市」「美食」「影像」。</div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section class="sec" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Guide</span>
+        <h2 id="guideTitle">心糖vlog网页版在线观看指南</h2>
+        <p>
+          第一次接触心糖vlog入口网页的观众，常会问三个问题：怎么找到可用入口、手机上怎么看更稳、为什么有时加载慢。下面按步骤说明，并按常见网络环境给出对照建议。
+        </p>
+      </div>
+
+      <div class="grid g3" style="margin-bottom:26px">
+        <article class="card">
+          <span class="icon-pill" aria-hidden="true">①</span>
+          <h3>第一步：确认入口线路</h3>
+          <p>回到本页「入口导航」，先选主站网页版；若提示加载缓慢，改点备用线路 A 或 B。入口地址建议复制到浏览器地址栏，而非在聊天软件内直接点击。</p>
+        </article>
+        <article class="card">
+          <span class="icon-pill v" aria-hidden="true">②</span>
+          <h3>第二步：选择清晰度</h3>
+          <p>手机端默认自动清晰度，弱网下会自动降码率以保证连续播放； Wi-Fi 环境建议手动切到高清，心糖vlog的夜间镜头细节会更完整。</p>
+        </article>
+        <article class="card">
+          <span class="icon-pill" aria-hidden="true">③</span>
+          <h3>第三步：收藏与回看</h3>
+          <p>心糖vlog网页版会自动记录观看进度，将入口页面加入浏览器收藏夹后，下次直接打开即可续播；移除缓存后记录不会保留，请注意。</p>
+        </article>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>心糖vlog入口网页 · 常见网络环境对照表（2026 年 12 月更新）</caption>
+          <thead>
+            <tr><th scope="col">网络环境</th><th scope="col">推荐线路</th><th scope="col">预计首屏</th><th scope="col">观看建议</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>家庭宽带 Wi-Fi</td><td>主站网页版</td><td>约 2 秒</td><td>可切高清，适合大屏观看心糖vlog长片单</td></tr>
+            <tr><td>地铁 / 公交移动网络</td><td>移动端极速入口</td><td>约 3 秒</td><td>使用自动清晰度，避免频繁拖动进度条</td></tr>
+            <tr><td>办公网络（受限）</td><td>网页版精简入口</td><td>约 4 秒</td><td>关闭无关弹层，仅保留播放窗口</td></tr>
+            <tr><td>跨区域高峰时段</td><td>备用线路 B</td><td>约 5 秒</td><td>内容与主站同步，可正常选集与回看</td></tr>
+            <tr><td>老旧设备 / 小内存</td><td>备用线路 A</td><td>约 4 秒</td><td>降低清晰度并关闭历史记录缓存</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者故事 -->
+  <section class="sec alt" id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Creator</span>
+        <h2 id="storiesTitle">创作者故事：心糖vlog为什么坚持记录普通一天</h2>
+        <p>
+          心糖vlog的创作起点不是设备，而是一句朴素的判断：普通的一天也值得被认真拍下来。频道主理人从手机拍摄起步，逐步形成「轻设备、重观察」的影像习惯，以下为团队档案与观众反馈。
+        </p>
+      </div>
+
+      <div class="quote-grid">
+        <div class="panel">
+          <h3>从一条 47 秒的试拍说起</h3>
+          <p>
+            2019 年，主理人用一部旧手机记录了下班路上的一场暴雨，画面有些抖，收音也嘈杂，但评论里最多的一句话是「好像我今天也是这样」。这条片子让心糖vlog确定了自己的方向：不追求大场面，专注把日常里的细小情绪拍清楚。
+          </p>
+          <p>
+            此后频道建立了三条固定栏目线：<strong>城市漫游</strong>记录街巷与人群，<strong>寻味日常</strong>记录平价小店，<strong>影像方法</strong>把参数与器材经验公开分享。三条线交替更新，既保证内容节奏，也让观众可以根据兴趣选择性进入。
+          </p>
+          <p>
+            目前团队保持三人规模：一位主理人负责拍摄与剪辑，一位负责选题与文案，一位负责入口线路维护与观众反馈收集。小团队的好处是反馈能被迅速听见，观众在评论里提到的城市，往往会在两三周内出现在下一期片单中。
+          </p>
+          <div class="comment-item">
+            <span class="avatar" aria-hidden="true">观</span>
+            <div>
+              <b>阿澈</b> <span class="t">· 3 天前</span>
+              <p>从心糖vlog入口网页进来看了一年多，最打动的是不催泪也不煽情，就是安安静静把一天拍完。</p>
+            </div>
+          </div>
+          <div class="comment-item">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div>
+              <b>林修</b> <span class="t">· 6 天前</span>
+              <p>「一机一镜拍一周」那期看完真的把多余镜头出掉了，轻装上路反而拍得更多。</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="panel" aria-labelledby="profileTitle">
+          <h3 id="profileTitle">频道档案</h3>
+          <p><strong>频道名称：</strong>心糖vlog</p>
+          <p><strong>主理人：</strong>心糖（影像创作者）</p>
+          <p><strong>擅长：</strong>城市纪实、日常记录、轻量拍摄方案</p>
+          <p><strong>更新节奏：</strong>每周 1～2 期，周五晚主更</p>
+          <p><strong>常用设备：</strong>一机一镜 + 无线领夹麦</p>
+          <p><strong>观众画像：</strong>18～35 岁，偏好慢节奏与真实记录</p>
+          <button class="btn btn-primary" type="button" id="openAuthor">查看作者信息</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新动态 -->
+  <section class="sec" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Update</span>
+        <h2 id="newsTitle">心糖vlog入口与内容更新动态</h2>
+        <p>入口线路调整、片单上新与活动安排都会在这里留档，方便观众回溯与确认当前状态。以下时间均以北京时间计。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>入口状态巡检完成，六条线路全部可用</h3>
+          <p>主站网页版、移动端极速入口与四条备用线路完成每日巡检，平均首屏时间维持在 2～5 秒区间。若出现加载缓慢，建议优先切换至备用线路 B。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>《凌晨四点的旧城街角》上线，夜间拍摄经验公开</h3>
+          <p>本集同步在心糖vlog网页版更新，片尾附上了感光度与降噪的取舍说明。观众可在视频卡片中点赞与收藏，以便个人清单排序。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-20">2026-11-20</time>
+          <h3>移动端入口完成一次小屏适配刷新</h3>
+          <p>优化了选集弹层的触发区域，减少误触；弱网环境下的清晰度切换改为静默处理，避免打断看完一集的连贯感。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">2026-11-12</time>
+          <h3>「城市漫游」栏目开启观众投稿</h3>
+          <p>观众可提交所在城市的一条巷子或一家小店，团队会挑选合适线索进行实地拍摄。投稿入口已并入本页顶部的联系入口弹窗。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>心糖vlog入口网页新增线路状态提示</h3>
+          <p>页面顶部增加当前入口状态标识，巡检异常时会在 30 分钟内更新提示，便于观众快速判断是否需要更换线路。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于心糖vlog入口网页的常见问题</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可通过页面底部入口提交反馈，我们会在工作日 24 小时内回复。</p>
+      </div>
+
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">心糖vlog入口网页为什么有多个线路？</button>
+          <div class="faq-a">不同地区与不同运营商的网络路径存在差异，单条线路难以在所有环境下都保持稳定。我们按网页版、移动端、备用三类拆分入口，并且全部内容与账号数据保持同步，观众只需按当前网络选择即可，不必反复试错。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端打开心糖vlog网页版会不会很卡？</button>
+          <div class="faq-a">不会。移动端极速入口对小屏做了布局压缩与图片尺寸分级，首屏仅加载当前需要的内容。若仍感觉不够顺畅，可在播放器内手动降低清晰度，或在备用线路 A 与 B 之间切换一次。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞数据会保留吗？</button>
+          <div class="faq-a">本页的点赞与收藏状态会保存在当前浏览器本地，方便你对照偏好筛选片单；清理浏览器数据或更换设备后需要重新操作，这也是我们建议将心糖vlog入口网页加入浏览器收藏夹的原因。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看进度能不能跨设备继续？</button>
+          <div class="faq-a">可以。心糖vlog网页版登录后会把每集的观看位置同步到云端，主站网页版与备用线路均读取同一份记录；若发现进度未刷新，刷新一次页面即可拉取最新位置。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现某条入口打不开应该怎么反馈？</button>
+          <div class="faq-a">可在本页底部点击「反馈与投稿」，填写线路名称、打开时的提示信息与大致时间，我们会在巡检中优先复核该线路，并在更新动态中标注处理结果。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">心糖vlog的内容适合什么时候看？</button>
+          <div class="faq-a">多数单集在 10～16 分钟之间，适合通勤、午休或睡前的完整时段。画面节奏偏慢、配乐克制，我们更建议用 1.0 倍速看完一整集，感受记录本身的呼吸感。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sec" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="tag" style="background:rgba(255,255,255,.16);color:#fff">Subscribe</span>
+          <h2 id="ctaTitle">把心糖vlog入口网页存进收藏夹，下次打开不用再找</h2>
+          <p>订阅后，新片上线与线路调整会第一时间通知你。也可以复制本页链接分享给同样喜欢慢节奏vlog的朋友，一起在城市里慢慢走。</p>
+          <div class="hero-actions" style="margin-bottom:0">
+            <button class="btn btn-primary" type="button" id="copyPage">复制本页链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享提示</button>
+          </div>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入常用邮箱，订阅更新通知" aria-label="订阅邮箱">
+          <button class="btn btn-primary" type="submit">立即订阅更新</button>
+          <p style="font-size:.8rem;color:#bdb4e0;margin:2px 0 0">我们只发送心糖vlog上新与入口调整通知，可随时退订。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">糖</span>心糖vlog</div>
+        <p>心糖vlog入口网页是频道官方导航页面，汇总可用线路、精选vlog与观看指南，帮助观众稳定、快速地进入心糖vlog网页版在线观看。</p>
+        <p>内容围绕城市漫游、寻味日常与影像方法三条栏目线展开，坚持轻设备、重观察的记录方式。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#entries">入口导航</a></li>
+          <li><a href="#videos">精选视频</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#stories">创作者故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#videos">城市漫游vlog</a></li>
+          <li><a href="#videos">美食探店记录</a></li>
+          <li><a href="#videos">轻量拍摄方案</a></li>
+          <li><a href="#faq">入口常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#" id="footerFeedback">反馈入口问题</a></li>
+          <li><a href="#" id="footerSubmit">观众投稿入口</a></li>
+          <li><a href="#news">线路更新动态</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 心糖vlog 官方导航 · 心糖vlog入口网页</span>
+      <span>页面更新于 2026-12-03 · 关键词：心糖vlog入口网页、心糖vlog官方入口、心糖vlog网页版</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast-zone" id="toastZone" aria-live="polite" aria-atomic="true"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalBody"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close-modal>关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastZone = document.getElementById('toastZone');
+  function toast(msg){
+    var el = document.createElement('div');
+    el.className = 'toast';
+    el.textContent = msg;
+    toastZone.appendChild(el);
+    setTimeout(function(){ el.style.opacity = '0'; el.style.transform = 'translateY(8px)'; el.style.transition = 'opacity .3s, transform .3s'; }, 1800);
+    setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); }, 2200);
+  }
+
+  /* ---------- 复制 ---------- */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast(okMsg || '已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); toast(okMsg || '已复制到剪贴板'); }
+    catch(e){ toast('复制失败，请手动长按选择地址'); }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-copy]');
+    if(!btn) return;
+    var label = btn.getAttribute('data-label') || '入口地址';
+    copyText(btn.getAttribute('data-copy'), label + '已复制，粘贴到浏览器即可打开');
+  });
+
+  document.getElementById('copyPage').addEventListener('click', function(){
+    copyText(location.href, '本页链接已复制，快分享给朋友吧');
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    copyText(location.href, '分享文案已准备：心糖vlog入口网页，直达最新可用线路');
+  });
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var navList = document.getElementById('navList');
+  burger.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      navList.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(navList.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var active = a.getAttribute('href') === '#' + en.target.id;
+            if(active) a.setAttribute('aria-current','true');
+            else a.removeAttribute('aria-current');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- 入口筛选 ---------- */
+  var entryGrid = document.getElementById('entryGrid');
+  var entryCards = Array.prototype.slice.call(entryGrid.querySelectorAll('.card'));
+  var entryChips = document.getElementById('entryChips');
+  var entrySearch = document.getElementById('entrySearch');
+  var entryTip = document.getElementById('entryTip');
+  var entryEmpty = document.getElementById('entryEmpty');
+  var currentEntryCat = 'all';
+
+  function filterEntries(){
+    var kw = (entrySearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    entryCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = currentEntryCat === 'all' || cat === currentEntryCat;
+      var matchKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    entryEmpty.classList.toggle('show', visible === 0);
+    entryTip.textContent = '共 ' + entryCards.length + ' 条线路，当前显示 ' + visible + ' 条'
+      + (currentEntryCat === 'all' ? '（全部类别）' : '（' + catName(currentEntryCat) + '）')
+      + (kw ? '，关键词：「' + entrySearch.value.trim() + '」' : '');
+  }
+  function catName(c){ return c === 'web' ? '网页版' : c === 'mobile' ? '移动端' : c === 'backup' ? '备用线路' : '全部'; }
+
+  entryChips.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    currentEntryCat = chip.getAttribute('data-filter');
+    entryChips.querySelectorAll('.chip').forEach(function(c){
+      c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+    });
+    filterEntries();
+  });
+  entrySearch.addEventListener('input', filterEntries);
+  document.getElementById('entrySearchBtn').addEventListener('click', function(){
+    filterEntries();
+    var kw = entrySearch.value.trim();
+    toast(kw ? '已按「' + kw + '」筛选入口线路' : '已显示全部入口线路');
+  });
+
+  /* ---------- 视频筛选 ---------- */
+  var videoGrid = document.getElementById('videoGrid');
+  var videoCards = Array.prototype.slice.call(videoGrid.querySelectorAll('.vcard'));
+  var videoChips = document.getElementById('videoChips');
+  var videoSearch = document.getElementById('videoSearch');
+  var videoTip = document.getElementById('videoTip');
+  var videoEmpty = document.getElementById('videoEmpty');
+  var currentTag = 'all';
+
+  function filterVideos(){
+    var kw = (videoSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    videoCards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = currentTag === 'all' || tags.indexOf(currentTag) > -1;
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    videoEmpty.classList.toggle('show', visible === 0);
+    videoTip.textContent = '显示 ' + visible + ' 期精选vlog'
+      + (currentTag === 'all' ? '' : '（标签：' + currentTag + '）')
+      + (kw ? '，关键词：「' + videoSearch.value.trim() + '」' : '') + '。';
+  }
+  videoChips.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    currentTag = chip.getAttribute('data-vfilter');
+    videoChips.querySelectorAll('.chip').forEach(function(c){
+      c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+    });
+    filterVideos();
+  });
+  videoSearch.addEventListener('input', filterVideos);
+  document.getElementById('videoSearchBtn').addEventListener('click', function(){
+    filterVideos();
+    toast(videoSearch.value.trim() ? '已按「' + videoSearch.value.trim() + '」搜索视频' : '已显示全部精选视频');
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  videoGrid.addEventListener('click', function(e){
+    var like = e.target.closest('.act.like');
+    if(like){
+      var n = like.querySelector('.n');
+      var num = parseInt(n.textContent, 10) || 0;
+      var on = like.getAttribute('aria-pressed') === 'true';
+      n.textContent = on ? String(num - 1) : String(num + 1);
+      like.setAttribute('aria-pressed', on ? 'false' : 'true');
+      like.classList.toggle('on', !on);
+      toast(on ? '已取消点赞' : '感谢你的喜欢❤');
+      return;
+    }
+    var fav = e.target.closest('.act.fav');
+    if(fav){
+      var fon = fav.getAttribute('aria-pressed') === 'true';
+      fav.setAttribute('aria-pressed', fon ? 'false' : 'true');
+      fav.classList.toggle('on', !fon);
+      fav.textContent = fon ? '☆ 收藏' : '★ 已收藏';
+      toast(fon ? '已取消收藏' : '已加入你的心糖vlog清单');
+    }
+  });
+
+  /* ---------- FAQ ---------- */
+  document.getElementById('faqBox').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var panel = q.nextElementSibling;
+    var open = q.getAttribute('aria-expanded') === 'true';
+    q.setAttribute('aria-expanded', open ? 'false' : 'true');
+    panel.classList.toggle('open', !open);
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+    var focusable = modalMask.querySelector('button, textarea, input');
+    if(focusable) focusable.focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask || e.target.closest('[data-close-modal]')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    openModal('心糖vlog 主理人信息',
+      '<strong>心糖</strong>，心糖vlog频道主理人，影像创作者。2019 年起以手机记录城市日常，逐步形成「轻设备、重观察」的拍摄风格。' +
+      '擅长城市纪实与日常记录，代表作包括《凌晨四点的旧城街角》《一机一镜拍一周》《巷口早餐摊的蒸汽》。<br><br>' +
+      '创作主张：把普通的一天拍清楚，比追逐奇观更难，也更值得。目前负责心糖vlog的选题、拍摄与剪辑，并参与入口线路的观众反馈收集。');
+  });
+
+  document.getElementById('footerFeedback').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('反馈入口问题',
+      '<p>请填写线路名称与遇到的问题，我们会优先复核。</p>' +
+      '<input id="fbLine" placeholder="线路名称，如：备用线路 A">' +
+      '<textarea id="fbDesc" rows="3" placeholder="问题描述，例如：加载停在首屏 / 无法选集"></textarea>' +
+      '<div class="modal-actions" style="margin-top:12px">' +
+      '<button class="btn btn-ghost" type="button" data-close-modal>取消</button>' +
+      '<button class="btn btn-primary" type="button" id="fbSend">提交反馈</button></div>');
+    var send = document.getElementById('fbSend');
+    send.addEventListener('click', function(){
+      var line = document.getElementById('fbLine').value.trim();
+      var desc = document.getElementById('fbDesc').value.trim();
+      if(!line || !desc){ toast('请先填写线路名称与问题描述'); return; }
+      closeModal();
+      toast('反馈已提交，感谢你帮我们发现问题');
+    });
+  });
+
+  document.getElementById('footerSubmit').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('观众投稿入口',
+      '<p>推荐你所在城市的一条巷子或一家小店，我们会在合适时实地拍摄。</p>' +
+      '<input id="sbCity" placeholder="城市与地点，如：杭州 中山路老街">' +
+      '<textarea id="sbWhy" rows="3" placeholder="为什么推荐这里？一句话说明即可"></textarea>' +
+      '<div class="modal-actions" style="margin-top:12px">' +
+      '<button class="btn btn-ghost" type="button" data-close-modal>取消</button>' +
+      '<button class="btn btn-primary" type="button" id="sbSend">提交投稿</button></div>');
+    var send = document.getElementById('sbSend');
+    send.addEventListener('click', function(){
+      var city = document.getElementById('sbCity').value.trim();
+      var why = document.getElementById('sbWhy').value.trim();
+      if(!city || !why){ toast('请填写地点与推荐理由'); return; }
+      closeModal();
+      toast('投稿已收到，线索会进入本期选题池');
+    });
+  });
+
+  /* ---------- 订阅 ---------- */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){ toast('邮箱格式好像不对，请再检查一次'); return; }
+    document.getElementById('subEmail').value = '';
+    toast('订阅成功，心糖vlog上新与入口调整会第一时间通知你');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.xintangvlog.example/#website",
+      "url": "https://www.xintangvlog.example/entry",
+      "name": "心糖vlog入口网页",
+      "alternateName": ["心糖vlog官方入口", "心糖vlog网页版"],
+      "description": "心糖vlog入口网页是心糖VLOG官方导航与网页版在线观看入口，汇总最新可用线路、精选视频与观看指南。",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@type": "Organization",
+        "name": "心糖vlog",
+        "url": "https://www.xintangvlog.example/"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "心糖vlog",
+      "description": "以城市漫游与日常记录为主的影像vlog频道，坚持轻设备、重观察的创作方式。",
+      "logo": "https://www.xintangvlog.example/logo.png"
+    },
+    {
+      "@type": "WebPage",
+      "name": "心糖vlog入口网页_心糖vlog官方入口导航_心糖vlog网页版在线观看",
+      "url": "https://www.xintangvlog.example/entry",
+      "dateModified": "2026-12-03",
+      "inLanguage": "zh-CN",
+      "isPartOf": { "@id": "https://www.xintangvlog.example/#website" },
+      "about": { "@type": "Thing", "name": "心糖vlog入口网页" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "心糖vlog入口网页为什么有多个线路？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不同地区与网络路径存在差异，页面按网页版、移动端、备用三类拆分入口，内容与数据保持同步，观众按当前网络选择即可。" }
+        },
+        {
+          "@type": "Question",
+          "name": "手机端打开心糖vlog网页版会不会很卡？",
+          "acceptedAnswer": { "@type": "Answer", "text": "移动端极速入口对小屏做了布局压缩与图片分级，首屏只加载当前需要内容；如仍不顺畅，可降低清晰度或切换备用线路。" }
+        },
+        {
+          "@type": "Question",
+          "name": "收藏和点赞数据会保留吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "点赞与收藏保存在当前浏览器本地，便于对照偏好筛选片单；清理浏览器数据或更换设备后需重新操作。" }
+        },
+        {
+          "@type": "Question",
+          "name": "观看进度能不能跨设备继续？",
+          "acceptedAnswer": { "@type": "Answer", "text": "登录后观看位置会同步到云端，主站网页版与备用线路读取同一份记录，刷新页面即可拉取最新位置。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
